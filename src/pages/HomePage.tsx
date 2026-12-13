@@ -30,13 +30,22 @@ export function HomePage({ currentPath, onNavigate }: HomePageProps) {
     <div ref={pageRef} className="min-h-screen flex flex-col bg-white">
       {/* Hero Section */}
       <section className="relative w-full pb-12 sm:pb-16 lg:pb-[72px] overflow-hidden bg-neutral-900">
-        <img
+        <video
           data-gsap="parallax"
-          src={SITE_ASSETS.heroHomeBg}
-          alt=""
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          poster={SITE_ASSETS.heroVideoPoster}
           aria-hidden="true"
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none will-change-transform"
+          className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none will-change-transform"
+        >
+          <source src={SITE_ASSETS.heroVideoMp4} type="video/mp4" />
+        </video>
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/30 to-black/55 pointer-events-none"
+          aria-hidden="true"
         />
 
         <Navbar

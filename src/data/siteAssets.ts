@@ -4,6 +4,8 @@ export const SITE_ASSETS = {
   "logoBlack": "/xplore-assets/6706060ba2b0a75031425530_Company_Logo_Black.png",
   "favicon": "/xplore-assets/favicon.png",
   "heroHomeBg": "/xplore-assets/67049fbdebc8253b28f774e0_jjj.webp",
+  "heroVideoMp4": "/xplore-assets/6704980959c22352c2589f32_671607bfdca693ca91fc2fa5_2941521-hd_1280_720_24fps-transcode.mp4",
+  "heroVideoPoster": "/xplore-assets/6704980959c22352c2589f32_671607bfdca693ca91fc2fa5_2941521-hd_1280_720_24fps-poster-00001.jpg",
   "heroPackagesBg": "/xplore-assets/670734291ad8a872ca80a602_Cover_package.webp",
   "heroGalleryBg": "/xplore-assets/671611365fd5cfb2ad589b20_BG_Gallery.webp",
   "heroAboutBg": "/xplore-assets/6706066e1f9aff637ed4475a_header_about.webp",
