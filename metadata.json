@@ -1,0 +1,6 @@
+{
+  "name": "Xplore",
+  "description": "Embark on Journey not just destinations with our trips. Curated travel packages, visual galleries, and transformative adventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,88 @@
+// Verified local asset paths mirrored from xplore-travel.webflow.io
+export const SITE_ASSETS = {
+  "logoWhite": "/xplore-assets/6704aff9dfc0d5a2f6fa79d4_Logo_Xplore.png",
+  "logoBlack": "/xplore-assets/6706060ba2b0a75031425530_Company_Logo_Black.png",
+  "favicon": "/xplore-assets/favicon.png",
+  "heroHomeBg": "/xplore-assets/67049fbdebc8253b28f774e0_jjj.webp",
+  "heroPackagesBg": "/xplore-assets/670734291ad8a872ca80a602_Cover_package.webp",
+  "heroGalleryBg": "/xplore-assets/671611365fd5cfb2ad589b20_BG_Gallery.webp",
+  "heroAboutBg": "/xplore-assets/6706066e1f9aff637ed4475a_header_about.webp",
+  "newsletterHomeBg": "/xplore-assets/6705ec44c68e650e67f2b029_Newsletter_iage.webp",
+  "newsletterPackagesBg": "/xplore-assets/670cf0fd365552a6dd906fdc_BG_Package.webp",
+  "newsletterAboutBg": "/xplore-assets/67072ff864d23e1f9cd70339_Email_Newsletter_Brands_Section.webp",
+  "valueUserIcon": "/xplore-assets/6704d76f7fae78d61efbef5e_User.png",
+  "valueSustainableIcon": "/xplore-assets/6715bef1690cf1c9e9bb6e52_Sustainable_Icon.png",
+  "valueAuthenticIcon": "/xplore-assets/6704d76f8541bdec25eb39e0_Authentic.png",
+  "valueStarIcon": "/xplore-assets/6715bf3eb3c128a2cf318575_Star_Icon.png",
+  "quoteIcon": "/xplore-assets/6705e2e0164c5287f445dbf0_double-quotes.png",
+  "leftArrowIcon": "/xplore-assets/6708ad7796414aeb639a8855_Left_Arrow_Filled.png",
+  "rightArrowIcon": "/xplore-assets/6708ad76e2f73cc8f50a79c7_Right_Arrow_Filled.png",
+  "phoneIconWhite": "/xplore-assets/6705fc0d23220230510ba4bf_Phone_Icon.png",
+  "locationIconWhite": "/xplore-assets/6705fc0d51e83b2ebae22d49_Location_Icon.png",
+  "locationIconPinWhite": "/xplore-assets/670734cf4dfbc8d44a223843_Location_Iconn.png",
+  "timeIconWhite": "/xplore-assets/670734cfb3d99c9c4ce08c68_Time_icon.png",
+  "locationIconBlack": "/xplore-assets/67107ea76761bcf051d80b55_Location_Icon_Black.png",
+  "durationIconBlack": "/xplore-assets/67107eace170f6e2e708635f_Duration_Icon_Black.png",
+  "tickIcon": "/xplore-assets/67108b3b4faa84026ff2361f_Tick_Icon.png",
+  "xIcon": "/xplore-assets/67108c7e6bc28ca1e5d2e1a1_X_Icon.png",
+  "contactPhoneIcon": "/xplore-assets/6708ce6f5859b09b284afc6d_Icon_Phone.png",
+  "contactMailIcon": "/xplore-assets/6708ce6f0f1192997df7cce8_Icon_Mail.png",
+  "contactMapIcon": "/xplore-assets/6708ce6f305c33c4933bebe4_Icon_Map.png",
+  "instagramIcon": "/xplore-assets/671764d9d9384ce47a6d55b8_instagram_1.png",
+  "emailTeamIcon": "/xplore-assets/6717626d29f516f225752cdc_Email_Icon.png",
+  "linkedinIcon": "/xplore-assets/671765675db3b60a54d75bd2_linkedin_1.png",
+  "homeVideoMp4": "/xplore-assets/6704980959c22352c2589f32_670dceb8af2398714a095e3a_6981302-sd_960_540_25fps-transcode.mp4",
+  "homeVideoPoster": "/xplore-assets/6704980959c22352c2589f32_670dceb8af2398714a095e3a_6981302-sd_960_540_25fps-poster-00001.jpg",
+  "aboutTopVideoMp4": "/xplore-assets/6704980959c22352c2589f32_6715dc5c822287f94172d67b_5559529-hd_1282_720_60fps-transcode.mp4",
+  "aboutTopVideoPoster": "/xplore-assets/6704980959c22352c2589f32_6715dc5c822287f94172d67b_5559529-hd_1282_720_60fps-poster-00001.webp",
+  "aboutPhoto": "/xplore-assets/671607219f5ce3d12fca344c_8963688.webp",
+  "aboutJourneyVideoMp4": "/xplore-assets/6704980959c22352c2589f32_671607bfdca693ca91fc2fa5_2941521-hd_1280_720_24fps-transcode.mp4",
+  "aboutJourneyVideoPoster": "/xplore-assets/6704980959c22352c2589f32_671607bfdca693ca91fc2fa5_2941521-hd_1280_720_24fps-poster-00001.jpg",
+  "galleryBottomVideoMp4": "/xplore-assets/6704980959c22352c2589f32_67371c7f810150f196bbf64a_lv_0_20241115170203-transcode.mp4",
+  "galleryBottomVideoPoster": "/xplore-assets/6704980959c22352c2589f32_67371c7f810150f196bbf64a_lv_0_20241115170203-poster-00001.jpg",
+  "testimonials": [
+    "/xplore-assets/670dd469c9c3766a1f178059_Woman_2.webp",
+    "/xplore-assets/670dd23d454c31f64ba7b315_Man_2.webp",
+    "/xplore-assets/670dd46925fd5165d78bcb09_Woman_1.webp",
+    "/xplore-assets/670dd23dc05d9be6769dc12d_Man_1.webp",
+    "/xplore-assets/670dd23cc689414513195307_Man_3.webp"
+  ],
+  "partnerLogos": [
+    "/xplore-assets/6705f1491cae83f153180a09_Xplore_Logo_3.png",
+    "/xplore-assets/6705f1489d12bc90dbdbe5ef_Xplore_Logo_5.png",
+    "/xplore-assets/6705f149fa441ccffb6f58b7_Xplore_Logo_2.png",
+    "/xplore-assets/6705f1484a55959624ca95c2_Xplore_Logo_4.png",
+    "/xplore-assets/6705f148dfc91c776b7cad9a_Xplore_Logo_6.png",
+    "/xplore-assets/6705f1485aee7ca914fd3250_Xplore_Logo_1.png"
+  ],
+  "galleryGrid": [
+    "/xplore-assets/6707489b26c2f09fcabf6f43_gallery_1.webp",
+    "/xplore-assets/6707489b87f1e0f555ef0c84_gallery_2.webp",
+    "/xplore-assets/6707489b3133465cd705c3b2_gallery_3.webp",
+    "/xplore-assets/6707489bd04cfd38a1e626b6_gallery_4.webp",
+    "/xplore-assets/6707489bc1563c1375243145_gallery_5.webp",
+    "/xplore-assets/6707489b3133465cd705c39e_gallery_6.webp",
+    "/xplore-assets/6707489b8b44975ec5021d1d_gallery_7.webp"
+  ],
+  "cultureSlides": [
+    "/xplore-assets/671611c78faccaa23be4282b_Culture_1.webp",
+    "/xplore-assets/67161d693da13cae64a53938_Culture_2.webp",
+    "/xplore-assets/67161de2665b020f8029c889_Culture_3.webp"
+  ],
+  "europeSlides": [
+    "/xplore-assets/6716efc4bc8322ca396f4a32_journey_3.webp",
+    "/xplore-assets/6716efc40cd3dc560ef01ab9_Journey_2.webp",
+    "/xplore-assets/6716efc4b8150ee152da2bc8_Journey_1.webp",
+    "/xplore-assets/6716efc4b8150ee152da2bc8_Journey_1.webp",
+    "/xplore-assets/6716f969baeec5b30f5b6035_journey_5.webp",
+    "/xplore-assets/6716f969baeec5b30f5b603a_journey_6.webp"
+  ],
+  "team": {
+    "anitaBw": "/xplore-assets/670cb8069b68e610db0b1fb2_Anita_Black.webp",
+    "anitaColor": "/xplore-assets/6715dadf78a3dccbef5dca26_Anita_Patel_-_Color.webp",
+    "smithBw": "/xplore-assets/670cc0c86de0b9f5f3c28f49_smith_black.webp",
+    "smithColor": "/xplore-assets/6715dae194e7b4b6c26bcf1b_Smith_Xander_Color.webp",
+    "oliviaBw": "/xplore-assets/670cc0c77d18b9fa06e4a024_olive_black.webp",
+    "oliviaColor": "/xplore-assets/6715dae194e7b4b6c26bcf12_Oliv_Color.webp"
+  }
+} as const;
